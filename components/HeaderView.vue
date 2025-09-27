@@ -1,0 +1,12 @@
+<template>
+  <div class="row"  style="margin-top: 15px">
+    <NuxtLink class="three columns button button-primary" to="/">
+      Home</NuxtLink>
+    <NuxtLink class="three columns button button-primary" to="/comics_index">
+      Comics</NuxtLink>
+    <NuxtLink class="three columns button button-primary" to="/illustrators_index">
+      Illustrators</NuxtLink>
+    <NuxtLink class="three columns button button-primary" to="/characters_index">
+      Characters</NuxtLink>
+  </div>
+</template>
